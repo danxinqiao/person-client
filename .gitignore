@@ -1,0 +1,16 @@
+# 依赖与构建产物
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# 环境与密钥
+.env
+.env.local
+.env.*.local
+
+# 系统与编辑器文件
+.DS_Store
+*.swp
+*.swo
+*~

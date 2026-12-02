@@ -1,0 +1,12 @@
+# 构建产物
+dist
+node_modules
+playwright-report
+test-results
+
+# 锁文件
+pnpm-lock.yaml
+
+# 文档与契约：由人/AI 手写维护，不走格式化
+*.md
+contract/

@@ -1,0 +1,8 @@
+openapi: 3.1.0
+info:
+  title: person-client 消费的 API 契约
+  version: "0.0.0"
+  description: |
+    从 person_web/requirements/<编号>/需求总览.md 的冻结稿逐字拷贝
+    （plan_team.md §10）。生成 src/types/api.gen.ts 的输入。
+paths: {}
